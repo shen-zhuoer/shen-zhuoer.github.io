@@ -49,3 +49,13 @@ education:
 awards:
 - name: Academic Excellence Scholarship, Fudan University
 - name: University Scholarship, Fudan University
+
+teaching:
+- role: Teaching Fellow
+  course: "Stochastic Processes (S&DS 3510 / MATH 2510 / S&DS 5510 / ECE 5021)"
+  institution: Yale University
+  date: Spring 2027
+- role: Teaching Fellow
+  course: "Probability Theory (S&DS 2410 / MATH 2410 / S&DS 5410)"
+  institution: Yale University
+  date: Fall 2026
