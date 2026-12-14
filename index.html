@@ -36,28 +36,9 @@ navbar_title: Home
         %}
         {% endif %}
 
-        <div class="my-3 p-0 bg-white shadow-sm rounded-xl">
-            <h6 class="border-bottom border-gray p-3 mb-0">
-                Teaching
-            </h6>
-            <div class="p-3">
-                <div class="d-flex justify-content-between align-items-baseline mb-2">
-                    <div>
-                        <strong>Teaching Fellow</strong>, Stochastic Processes (S&amp;DS 3510 / MATH 2510 / S&amp;DS 5510 / ECE 5021), Yale University
-                    </div>
-                    <div class="text-muted small text-nowrap ml-3">
-                        <i>Spring 2027</i>
-                    </div>
-                </div>
-                <div class="d-flex justify-content-between align-items-baseline">
-                    <div>
-                        <strong>Teaching Fellow</strong>, Probability Theory (S&amp;DS 2410 / MATH 2410 / S&amp;DS 5410), Yale University
-                    </div>
-                    <div class="text-muted small text-nowrap ml-3">
-                        <i>Fall 2026</i>
-                    </div>
-                </div>
-            </div>
-        </div>
+        {% if site.data.profile.teaching %}
+            {% include widgets/teaching_card.html %}
+        {% endif %}
+
     </div>
 </div>
